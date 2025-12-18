@@ -11,5 +11,3 @@
 
 <p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=sembo199&show_icons=true&locale=en&layout=compact" alt="sembo199" /></p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sembo199&" alt="sembo199" /></p>
-
